@@ -40,7 +40,7 @@ python3 -m unittest discover -s tests -v
 
 ## Live Commercial Data APIs & Remote MCP
 
-- **MarketScope Remote MCP (10 free calls/day, no API key):** `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 259k digital products, 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing)).
+- **MarketScope Remote MCP (2 free calls/day, no API key):** `claude mcp add --transport http marketscope https://marketscope.windseed.app/mcp` — query 31.6k commercial SaaS pricing pages, 475k+ digital products (52 stores), 5.3M iOS apps, 2.57M Android apps, and 310k Chrome extensions ([docs & $19 credit pack / $19/mo](https://marketscope.windseed.app/#pricing)).
 - **Apify Store Pay-Per-Event APIs:** [SaaS Pricing & Traffic Intelligence ($4/1K)](https://apify.com/windseed/saas-pricing-traffic-intelligence) · [Digital Products Marketplace Intel ($2/1K)](https://apify.com/windseed/digital-products-marketplace-intel)
 
 ## Verified Production Email & Alerting Partners
